@@ -4,5 +4,6 @@ If you are using `ActionSheetPicker-3.0` in your app or know of an app that uses
 * [Dr.Wallet](https://itunes.apple.com/us/app/da-ren-qikantan-jia-ji-budr.wallet/id686568005?mt=8&uo=4)
 * [Aww, Snap!](https://itunes.apple.com/us/app/aww-snap!/id642217864?mt=8&ign-mpt=uo%3D4)
 * [Decktracker](https://itunes.apple.com/us/app/decktracker/id913992761?mt=8)
+* [Wazinit](https://itunes.apple.com/us/app/wazinit/id863286745)
 
 
