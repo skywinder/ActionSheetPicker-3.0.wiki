@@ -1,7 +1,9 @@
 As it asked in [#86](https://github.com/skywinder/ActionSheetPicker-3.0/issues/):
 >Not to be that guy :man: but it's kinda odd that the name of the project is ActionSheetPicker-3.0 but the podspec version is 1.3.1. Why not just name the project ActionSheetPicker? I know this is a fork of https://github.com/TimCinel/ActionSheetPicker but still.
 
-I think almost everyone, have the same question. What the strange name with version prefix.
+I think almost everyone have the same question: What the strange name with version postfix.
+
+here is a story:
 
 Long time ago there is a 3 different ActionSheetPicker's projects. The original one https://github.com/TimCinel/ActionSheetPicker, https://github.com/brunow/ActionSheetPicker2 and mine fork from Tim's repo.
 
