@@ -79,6 +79,12 @@ ActionSheetStringPicker *colorPicker = [[ActionSheetStringPicker alloc] initWith
 [colorPicker addCustomButtonWithTitle:@"Selector" target:self selector:@selector(awesomeSelector)];
 ```
 
+#### Action by click outside of the picker:
+ Use property `tapDismissAction` to specify action, by clicking outside area of the picker:
+    - `TapActionNone` (default)
+    - `TapActionSuccess`
+    - `TapActionCancel`
+
 #### Other customisations:
 
 look at `AbstractActionSheetPicker` properties:
@@ -94,6 +100,6 @@ look at `AbstractActionSheetPicker` properties:
 - `popoverBackgroundViewClass` -allow popover customization on iPad
 - `supportedInterfaceOrientations` - You can set your own supportedInterfaceOrientations value to prevent dismissing picker in some special cases.
 - `tapDismissAction` -  to specify action, by clicking outside area of the picker
-    - TapActionNone,
-    - TapActionSuccess,
-    - TapActionCancel
+    - `TapActionNone`
+    - `TapActionSuccess`
+    - `TapActionCancel`
