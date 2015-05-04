@@ -82,9 +82,9 @@ ActionSheetStringPicker *colorPicker = [[ActionSheetStringPicker alloc] initWith
 #### Action by click outside of the picker:
  Use property `tapDismissAction` to specify action, by clicking outside area of the picker:
 
-    - `TapActionNone` (default)
-    - `TapActionSuccess`
-    - `TapActionCancel`
+- `TapActionNone` (default)
+- `TapActionSuccess`
+- `TapActionCancel`
 
 #### Other customisations:
 
