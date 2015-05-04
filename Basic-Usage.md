@@ -79,7 +79,7 @@ ActionSheetStringPicker *colorPicker = [[ActionSheetStringPicker alloc] initWith
 [colorPicker addCustomButtonWithTitle:@"Selector" target:self selector:@selector(awesomeSelector)];
 ```
 
-#### Action by click outside of the picker:
+#### Action by clicking outside of the picker:
  Use property `tapDismissAction` to specify action, by clicking outside area of the picker:
 
 - `TapActionNone` (default)
