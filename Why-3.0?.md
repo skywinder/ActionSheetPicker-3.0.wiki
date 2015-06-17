@@ -13,4 +13,4 @@ In that time I just implement my own version with new features and didn't expect
 
 I thinks that is a good idea to go back the original name. But many people, use `pod ActionSheetPicker-3.0`. And there is no way to inform them, that the branch name was changed.
 
-So I decided not to change the name of project.
+So I decided not to change the name of project yet.
