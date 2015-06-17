@@ -7,7 +7,7 @@ here is a story:
 
 Long time ago there is a 3 different ActionSheetPicker's projects. The original one https://github.com/TimCinel/ActionSheetPicker, https://github.com/brunow/ActionSheetPicker2 and mine fork from Tim's repo.
 
-Then I just want to create my own cocoapod for personal use (for that I need to have unique name for the project, that why it different) and that's why I named it with first thing that come to my head. Since ActionSheetPicker2 is already taken - I named mine in sarcasm manner: ActionSheetPicker-3.0.
+Then I just want to create my own cocoapod for personal use (for that I need to have unique name for the project, thats why it different) and that's why I named it with first thing that come to my head. Since ActionSheetPicker2 is already taken - I named mine in sarcasm manner: ActionSheetPicker-3.0.
 
 In that time I just implement my own version with new features and didn't expect that my project become main fork of ActionSheetPicker.
 
