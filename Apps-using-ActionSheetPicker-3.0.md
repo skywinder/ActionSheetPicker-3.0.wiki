@@ -8,5 +8,5 @@ If you are using `ActionSheetPicker-3.0` in your app or know of an app that uses
 * [Wazinit](https://itunes.apple.com/us/app/wazinit/id863286745)
 * [Park](https://itunes.apple.com/us/app/park/id976484976?ls=1&mt=8)
 * [True iService](https://itunes.apple.com/th/app/true-iservice/id394602822?mt=8)
-
+* [dibs](https://itunes.apple.com/us/app/dibs-app-safely-buy-sell-used/id779556743?mt=8)
 
