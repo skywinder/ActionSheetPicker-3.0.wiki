@@ -11,3 +11,4 @@ If you are using `ActionSheetPicker-3.0` in your app or know of an app that uses
 * [dibs app](https://itunes.apple.com/us/app/dibs-app-safely-buy-sell-used/id779556743?mt=8)
 
 * [Drunkalyzer](http://apple.co/2bAcbkU)
+* [Passport Stamps](http://apple.co/2bc5kKi)
