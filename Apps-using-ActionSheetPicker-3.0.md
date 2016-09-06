@@ -13,4 +13,4 @@ If you are using `ActionSheetPicker-3.0` in your app or know of an app that uses
 * [Passport Stamps](http://apple.co/2bc5kKi)
 * [DrinkControl](https://itunes.apple.com/us/app/drinkcontrol-free-track-drinks/id456207840?mt=8)
 * [Landlordy](https://itunes.apple.com/us/app/landlordy-free-rental-property/id975031084?mt=8)
-* [arise](https://www.abnehm-app.de)
+* [arise](http://www.abnehm-app.de)
