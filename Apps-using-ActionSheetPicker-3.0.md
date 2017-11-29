@@ -1,4 +1,3 @@
-=======
 If you are using `ActionSheetPicker-3.0` in your app or know of an app that uses it, please add it to this list.
 
 * [Quran With English Translation](https://itunes.apple.com/gb/app/quran-english-translation-text-audio/id1001413358?mt=8)
