@@ -21,5 +21,6 @@ If you are using `ActionSheetPicker-3.0` in your app or know of an app that uses
 * [ulockme](https://itunes.apple.com/us/app/ulockme-home/id1115167255?mt=8)
 * [Zorts Sports](https://itunes.apple.com/us/app/zorts-sports/id1028609836?mt=8)
 * [Evercam](https://itunes.apple.com/ie/app/evercam/id983189658?mt=8)
+* [RedHotPawn Online Chess](https://itunes.apple.com/us/app/redhotpawn-play-chess/id1201313767)
 * [YOUR APP CAN BE THERE](URL) :wink:
 
