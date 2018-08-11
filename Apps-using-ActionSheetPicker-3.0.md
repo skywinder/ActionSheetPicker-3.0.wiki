@@ -1,5 +1,6 @@
 If you are using `ActionSheetPicker-3.0` in your app or know of an app that uses it, please add it to this list.
 
+* [Easy Health Tracker](https://itunes.apple.com/us/app/easy-health-tracker/id1398460629?ls=1&mt=8)
 * [Pisth](https://itunes.apple.com/us/app/pisth/id1331070425?ls=1&mt=8)
 * [Quran With English Translation](https://itunes.apple.com/gb/app/quran-english-translation-text-audio/id1001413358?mt=8)
 * [Decktracker](http://decktracker.jovitoroyeca.com)
