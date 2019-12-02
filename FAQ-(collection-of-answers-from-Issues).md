@@ -9,3 +9,6 @@ I will put most of the popular questions here for easier navigation. Feel free t
 
 ### Customisation:
 
+- https://github.com/skywinder/ActionSheetPicker-3.0/issues/312
+- [ Multi Line Rows #263 ](https://github.com/skywinder/ActionSheetPicker-3.0/issues/263)
+
