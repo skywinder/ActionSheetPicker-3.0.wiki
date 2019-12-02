@@ -27,4 +27,4 @@ If you are using `ActionSheetPicker-3.0` in your app or know of an app that uses
 * [Aktion Lichtpunkt](https://itunes.apple.com/de/app/aktion-lichtpunkt/id911210932?mt=8)
 * [Haptik](https://haptik.ai/)
 * [Syncrogest app](https://apps.apple.com/it/app/syncrogest/id462766279)
-* [YOUR APP CAN BE THERE](URL) :wink: 
+* [YOUR APP CAN BE THERE (click this link to edit post)](https://github.com/skywinder/ActionSheetPicker-3.0/wiki/Apps-using-ActionSheetPicker-3.0/_edit) :wink: 
