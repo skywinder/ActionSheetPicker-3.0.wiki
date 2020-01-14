@@ -28,3 +28,4 @@ If you are using `ActionSheetPicker-3.0` in your app or know of an app that uses
 * [Haptik](https://haptik.ai/)
 * [Syncrogest app](https://apps.apple.com/it/app/syncrogest/id462766279)
 * [YOUR APP CAN BE THERE (click this link to edit post)](https://github.com/skywinder/ActionSheetPicker-3.0/wiki/Apps-using-ActionSheetPicker-3.0/_edit) :wink: 
+* [WeSalam](https://apps.apple.com/us/app/wesalam-hajj-umrah-guide/id670956837)
